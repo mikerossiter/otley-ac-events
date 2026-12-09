@@ -90,12 +90,12 @@
       "name": "PECO Cross Country - Race 2",
       "date": "2026-12-13",
       "time": "10:00",
-      "venue": "Pontefract Park, Pontefract",
+      "venue": "Pontefract Park, Pontefract, WF8 4QD - assembly area to the left of the lake",
       "distance": "1 mile at 10:00 (U10 and U12) / 2 miles at 10:20 (U14 and U17)",
       "ageGroups": "U10 to U17 - age 6 to 15 on 1 September 2026, normally school years 2 to 11",
       "cost": "£8 season ticket, online in advance only - covers all five races plus the relays and prize presentation",
       "link": "https://racebest.com/races/fa84e",
-      "notes": "Corrected date - this is Sunday 13 December, not the 12th. The two junior races go off before the senior race and are both chip timed. The 1 mile is at 10:00 for children aged 6 to 10 on 1 September 2026, and the 2 miles is at 10:20 for those aged 11 to 15. Prizes go to boys and girls in four groups - U10, U12, U14 and U17. Season tickets are sold online only, so enter early to be sure of a place. You may be able to pay £4 on the day for a single race, but you run as a guest and your results do not count towards the series awards - check with the organiser first. The price covers race fees, card charges and admin, with nothing else to pay. You collect a race number with a timing chip in it at the first race you go to, and keep the same number all season - turn up and run after that. A replacement costs £2.50 at Race HQ. You do not have to be a paid member of a running club, but you do need to name the club you are connected with. Only enter your child if you are confident they can run the distance; for the younger race, junior parkrun is a good guide. Dates and venues are still subject to landowner approval."
+      "notes": "Corrected date - this is Sunday 13 December, not the 12th. The two junior races go off before the senior race and are both chip timed. The 1 mile is at 10:00 for children aged 6 to 10 on 1 September 2026, and the 2 miles is at 10:20 for those aged 11 to 15. Prizes go to boys and girls in four groups - U10, U12, U14 and U17. Season tickets are sold online only, so enter early to be sure of a place. You may be able to pay £4 on the day for a single race, but you run as a guest and your results do not count towards the series awards - check with the organiser first. The price covers race fees, card charges and admin, with nothing else to pay. You collect a race number with a timing chip in it at the first race you go to, and keep the same number all season - turn up and run after that. A replacement costs £2.50 at Race HQ. You do not have to be a paid member of a running club, but you do need to name the club you are connected with. Only enter your child if you are confident they can run the distance; for the younger race, junior parkrun is a good guide. Dates and venues are still subject to landowner approval. Hosted by Ackworth Road Runners. The junior course is a single 1 mile lap, run clockwise and partly on cut grass, so spikes are fine: gently uphill from the start, a short steep drop at the far end, then flat to the finish. The 2 mile race is two laps of the same course. If you already have your number, you do not need to go to registration. Registration is only for runners who want to run as a guest on the day or need a replacement number. It is in a gazebo near the Pepperpot building, open 08:45 to 10:45. Parking in the park is very limited. The town centre car parks are free on Sundays and about three quarters of a mile away, and there is plenty of parking at Xscape at Junction 32 of the M62, about 1.75 miles away. The retail park only allows 2 hours. The racecourse itself is out of bounds - only cross it at the vehicle crossing near the children's play area. There are two toilets near the start and finish, with more at the far side of the racecourse buildings, about a third of a mile away. There are no changing rooms, so come ready to run or change in your club tent. Club tents go at the end of the car park near the start and finish. No refreshments are provided, but the Huggamug café in the Pavilion is open 10:00 to 14:00."
     },
     {
       "name": "PECO Cross Country - Race 3",
@@ -196,6 +196,18 @@
       "cost": "£25 for the whole league, paid once",
       "link": "http://www.westyorkshireathletics.org.uk/wyxcl26index.htm",
       "notes": "The last meeting of the league, and where the awards are handed out. Races start no earlier than: 11:45 U12 girls, 11:55 U12 boys, 12:05 U14 girls, 12:20 U14 boys, 12:40 U16 girls, 12:55 U16 boys, 13:00 U18 women, 13:20 U18 men. Prizes go to the first three in each age group, plus team awards - three to score in the junior age groups."
+    },
+    {
+      "name": "Yorkshire Cross Country Championships",
+      "date": "2027-01-09",
+      "time": "10:50",
+      "venue": "Middleton Park, Town Street, Middleton, Leeds, LS10 3SH",
+      "distance": "3,250m (U14) / 4,600m (U16) / 5,990m (U18 women, U18 men and U20 women) / 8,160m (U20 men)",
+      "ageGroups": "U14, U16, U18 and U20, with separate races for boys and girls - age as at 31 August 2027. U14 runners must be 12 or 13 on that date, so there is no U12 race",
+      "cost": "£13 per runner",
+      "entryDeadline": "2027-01-02",
+      "link": "https://www.race-results.co.uk/results/2027",
+      "notes": "The county championships, used to pick the Yorkshire teams for the Inter-Counties Championships on 13 March 2027. Enter online in advance - entries close on Saturday 2 January, there are no late entries, and no refunds if you drop out. You must be born in North, South or West Yorkshire, or have lived in the county for the last nine months, be a first claim club member and be registered with England Athletics. Run in your club vest. Start times: U14 girls 10:50, U14 boys 11:10, U16 girls 11:30, U16 boys 11:55, U18 women and U20 women 12:20, U18 men 13:45, U20 men 14:15. Collect numbers from your club's team manager on the day, not at the desk. Expect much the same course as the West Yorkshire League race here on 5 December, maybe with an extra bit of lap - the course map is provisional and may change. Parking in the park is limited; free overflow parking near the John Charles Centre for Sport (South Leeds Stadium) is about a mile's walk from the start. Portaloos on site but no changing rooms or showers. Medals to the first three runners and first three teams in each race, with three to score in the junior age groups. Results go up online on the race-results site."
     },
     {
       "name": "LSSA Schools Cross Country League - Race 2",
