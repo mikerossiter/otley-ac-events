@@ -4,79 +4,6 @@
   "contact": "Questions? Ask a coach at training, or message the parents' WhatsApp group. Always check the organiser's own page before you travel.",
   "events": [
     {
-      "name": "BeckBusters 2km Fun Run",
-      "date": "2026-09-20",
-      "time": "10:00",
-      "venue": "Bishop Monkton Primary School, St Johns Road, Bishop Monkton, HG3 3QW",
-      "distance": "2km, multi terrain and flat",
-      "ageGroups": "Ages 3 to under 15",
-      "cost": "£6",
-      "link": "https://racebest.com/races/yaker",
-      "notes": "Enter in advance - there are no entries on the day, and places are limited. The fun run goes off before the 10km. Under 8s must be accompanied by an adult, who does not need to enter or pay. Chip timed, medal for every finisher. Start time not published yet - check the entry page."
-    },
-    {
-      "name": "English Schools Fell Running Championships",
-      "date": "2026-10-04",
-      "time": "11:00",
-      "venue": "Sedbergh School, Lupton Fields, Sedbergh, LA10 5AB",
-      "distance": "3.5km (Y7) / 4.9km (Y8 and Y9) / 6.3km (Y10 and Y11) / 7.3km (Y12 and Y13)",
-      "ageGroups": "School years 7 to 13",
-      "link": "https://fellrunner.niftyentries.com/English-Schools-Fell-Running-Championships",
-      "notes": "Entries usually go through your school, so let them know if you want to run. First race 11:00 (Y7), then 11:30, 12:15 and 13:15. Prizes at 14:30. Fell or trail shoes, waterproof top, hat and gloves are compulsory - no kit, no run."
-    },
-    {
-      "name": "Wharfedale Harriers Quarry Runs",
-      "date": "2026-10-11",
-      "time": "10:30",
-      "venue": "Penistone Hill Country Park, Haworth",
-      "distance": "600m (U10) / 1600m (U12 and U14) / 2900m (U16 and U18)",
-      "ageGroups": "U10 to U18, minimum age 6 on the day. Ages are taken as at 31 December 2026",
-      "cost": "£2",
-      "notes": "Registration from 9:30 at the cricket hut, West End Cricket Club, Penistone Hill. First race 10:30 for U10s, the rest follow on. Goody bag for every runner, prizes for the top three in each age group and for fancy dress."
-    },
-    {
-      "name": "BOFRA - Wasdale Show",
-      "date": "2026-10-10",
-      "time": "13:00",
-      "venue": "Wasdale Head, West Cumbria, CA20 1EX",
-      "ageGroups": "U12 to U17.",
-      "cost": "U12s free. £5.",
-      "notes": "U12 + U14: COMPULSORY. Waterproof jacket (taped seams)."
-    },
-    {
-      "name": "PECO Cross Country - Race 1",
-      "date": "2026-11-08",
-      "time": "10:00",
-      "venue": "Temple Newsam Country Park, Leeds",
-      "distance": "1 mile at 10:00 (U10 and U12) / 2 miles at 10:20 (U14 and U17)",
-      "ageGroups": "U10 to U17 - age 6 to 15 on 1 September 2026, normally school years 2 to 11",
-      "cost": "£8 season ticket, online in advance only - covers all five races plus the relays and prize presentation",
-      "link": "https://racebest.com/races/8w7su",
-      "notes": "Entries are open. The two junior races go off before the senior race and are both chip timed. The 1 mile is at 10:00 for children aged 6 to 10 on 1 September 2026, and the 2 miles is at 10:20 for those aged 11 to 15. Prizes go to boys and girls in four groups - U10, U12, U14 and U17. There is no entry on the day - the only way in is to buy the season ticket online in advance, so enter early to be sure of a place. The price covers race fees, card charges and admin, with nothing else to pay. You collect a race number with a timing chip in it at the first race you go to, and keep the same number all season - turn up and run after that. A replacement costs £2.50 at Race HQ. You do not have to be a paid member of a running club, but you do need to name the club you are connected with. Only enter your child if you are confident they can run the distance; for the younger race, junior parkrun is a good guide. Dates and venues are still subject to landowner approval. Race HQ and toilets are in The Courtyard at Temple Newsam; the start and finish are on the field in front of Temple Newsam House, about a five minute walk away. There is no water, no baggage store and no changing rooms. The race is capped at 700 entries."
-    },
-    {
-      "name": "BOFRA - Litton Birks",
-      "date": "2026-11-21",
-      "time": "10:30",
-      "venue": "The Queens Arms, Litton, North Yorkshire, BD23 5QJ",
-      "ageGroups": "U9, U12, U14, U17 - age on 1 May 2026, minimum age 6 on the day",
-      "cost": "£3, entry on the day only",
-      "link": "https://www.fellrunner.org.uk/races/fd9416a2-55d0-475d-b127-97289a1219a0",
-      "notes": "A fell race in the Yorkshire Dales. Junior races start from 10:30 and the senior race is not before 12:00. Juniors enter on the day only - registration at the Queens Arms opens at 9:30. Junior distances are not published. Parking on the day is in a field 300m from the start. Prizegiving is at the Queens Arms; if you want to eat at the pub, you must book ahead."
-    },
-    {
-      "name": "Northern Athletics November Indoor Open",
-      "date": "2026-11-21",
-      "time": "10:15",
-      "venue": "English Institute of Sport (EIS), Coleridge Road, Sheffield, S9 5DA",
-      "distance": "Indoor track and field. U14 and U16: 60m, 600m, 1000m, long jump, shot, pole vault. U18 and U20: 60m, 150m, 1000m, 2000m, shot, pole vault, triple jump",
-      "ageGroups": "U14, U16, U18 and U20 (seniors too) - age groups as at 31 August 2027. No U12 events",
-      "cost": "£13 per event",
-      "entryDeadline": "2026-11-13",
-      "link": "https://meets.rosterathletics.com/public/competitions/details/about?id=29698",
-      "notes": "An indoor track and field meeting, not a cross country race. You need a valid England Athletics competition licence. U14 and U16 can enter up to 3 events, U18 up to 4. Entries close at 18:00 on Friday 13 November and there are no entries on the day. The organiser expects a lot of interest and may hand entries back if limits are reached. Collect your number on the day. Timetable for U14 and U16: 60m at 10:15 (register by 09:45), 1000m at 12:15 and 600m at 12:50. Field events: U16 girls shot 10:15, boys long jump 11:30, boys shot 12:45, U14 girls shot 13:45, girls long jump 14:00, and pole vault at 10:30 (best under 3m) or 13:30 (best over 3m). Timetable for U18 and U20: 60m at 11:00, 1000m at 12:25, 2000m at 13:10 and 150m at 13:45. The organiser will post any updates on the Northern Athletics website in the week before. U14 and U16 are seeded together, as are U18 and U20 with the seniors. Four attempts in long jump, triple jump and shot, and shot uses your own age group's weight. You will be asked for a season's best when entering; a best guess is fine if you do not have one. Entries cannot be passed to someone else, and refunds are only given if the organiser cancels."
-    },
-    {
       "name": "Wharfedale Harriers Quarry Runs",
       "date": "2026-12-20",
       "time": "10:30",
@@ -95,7 +22,7 @@
       "ageGroups": "U10 to U17 - age 6 to 15 on 1 September 2026, normally school years 2 to 11",
       "cost": "£8 season ticket, online in advance only - covers all five races plus the relays and prize presentation",
       "link": "https://racebest.com/races/fa84e",
-      "notes": "Corrected date - this is Sunday 13 December, not the 12th. The two junior races go off before the senior race and are both chip timed. The 1 mile is at 10:00 for children aged 6 to 10 on 1 September 2026, and the 2 miles is at 10:20 for those aged 11 to 15. Prizes go to boys and girls in four groups - U10, U12, U14 and U17. Season tickets are sold online only, so enter early to be sure of a place. You may be able to pay £4 on the day for a single race, but you run as a guest and your results do not count towards the series awards - check with the organiser first. The price covers race fees, card charges and admin, with nothing else to pay. You collect a race number with a timing chip in it at the first race you go to, and keep the same number all season - turn up and run after that. A replacement costs £2.50 at Race HQ. You do not have to be a paid member of a running club, but you do need to name the club you are connected with. Only enter your child if you are confident they can run the distance; for the younger race, junior parkrun is a good guide. Dates and venues are still subject to landowner approval. Hosted by Ackworth Road Runners. The junior course is a single 1 mile lap, run clockwise and partly on cut grass, so spikes are fine: gently uphill from the start, a short steep drop at the far end, then flat to the finish. The 2 mile race is two laps of the same course. If you already have your number, you do not need to go to registration. Registration is only for runners who want to run as a guest on the day or need a replacement number. It is in a gazebo near the Pepperpot building, open 08:45 to 10:45. Parking in the park is very limited. The town centre car parks are free on Sundays and about three quarters of a mile away, and there is plenty of parking at Xscape at Junction 32 of the M62, about 1.75 miles away. The retail park only allows 2 hours. The racecourse itself is out of bounds - only cross it at the vehicle crossing near the children's play area. There are two toilets near the start and finish, with more at the far side of the racecourse buildings, about a third of a mile away. There are no changing rooms, so come ready to run or change in your club tent. Club tents go at the end of the car park near the start and finish. No refreshments are provided, but the Huggamug café in the Pavilion is open 10:00 to 14:00."
+      "notes": "The two junior races go off before the senior race and are both chip timed. The 1 mile is at 10:00 for children aged 6 to 10 on 1 September 2026, and the 2 miles is at 10:20 for those aged 11 to 15. Prizes go to boys and girls in four groups - U10, U12, U14 and U17. Season tickets are sold online only, so enter early to be sure of a place. You may be able to pay £4 on the day for a single race, but you run as a guest and your results do not count towards the series awards - check with the organiser first. The price covers race fees, card charges and admin, with nothing else to pay. You collect a race number with a timing chip in it at the first race you go to, and keep the same number all season - turn up and run after that. A replacement costs £2.50 at Race HQ. You do not have to be a paid member of a running club, but you do need to name the club you are connected with. Only enter your child if you are confident they can run the distance; for the younger race, junior parkrun is a good guide. Dates and venues are still subject to landowner approval. Hosted by Ackworth Road Runners. The junior course is a single 1 mile lap, run clockwise and partly on cut grass, so spikes are fine: gently uphill from the start, a short steep drop at the far end, then flat to the finish. The 2 mile race is two laps of the same course. If you already have your number, you do not need to go to registration. Registration is only for runners who want to run as a guest on the day or need a replacement number. It is in a gazebo near the Pepperpot building, open 08:45 to 10:45. Parking in the park is very limited. The town centre car parks are free on Sundays and about three quarters of a mile away, and there is plenty of parking at Xscape at Junction 32 of the M62, about 1.75 miles away. The retail park only allows 2 hours. The racecourse itself is out of bounds - only cross it at the vehicle crossing near the children's play area. There are two toilets near the start and finish, with more at the far side of the racecourse buildings, about a third of a mile away. There are no changing rooms, so come ready to run or change in your club tent. Club tents go at the end of the car park near the start and finish. No refreshments are provided, but the Huggamug café in the Pavilion is open 10:00 to 14:00."
     },
     {
       "name": "PECO Cross Country - Race 3",
@@ -142,40 +69,6 @@
       "notes": "End of season relays and prize presentation, hosted by Rothwell Harriers. Free to anyone who has a PECO season ticket. Team entry opens online at 10:00 on 22 February 2027, with room for up to 120 teams, and team changes can be made until 10pm on Friday 5 March. Race HQ is still to be confirmed. Dates and venues are still subject to landowner approval."
     },
     {
-      "name": "West Yorkshire XC League - Race 1",
-      "date": "2026-10-11",
-      "time": "11:45",
-      "venue": "Cliffe Castle, Keighley",
-      "distance": "2500m (U12) / 3500m (U14) / 4000m (U16 girls) / 5000m (U16 boys and U18 women) / 6500m (U18 men)",
-      "ageGroups": "U12, U14, U16 and U18, with separate races for boys and girls. Junior ages are taken as at 31 August 2027, so U12 runners must be born on or before 31 August 2017 - there is no U10 race",
-      "entryDeadline": "2026-10-04",
-      "cost": "£25, which covers all five meetings",
-      "link": "http://www.westyorkshireathletics.org.uk/wyxcl26index.htm",
-      "notes": "Meeting 1 of 5. Enter in advance through the SportSoft system linked from the league page - there are no entries on the day. One £25 fee covers the whole league. Entries for this first meeting close on 4 October; if you miss that, entries reopen afterwards for the remaining four. Every runner needs an up to date England Athletics registration. You collect a league number at this meeting - keep it for the rest of the season. Races start no earlier than: 11:45 U12 girls, 11:55 U12 boys, 12:05 U14 girls, 12:20 U14 boys, 12:40 U16 girls, 12:55 U16 boys, 13:00 U18 women, 13:20 U18 men."
-    },
-    {
-      "name": "West Yorkshire XC League - Race 2",
-      "date": "2026-11-14",
-      "time": "11:45",
-      "venue": "Thornes Park, Wakefield",
-      "distance": "2500m (U12) / 3500m (U14) / 4000m (U16 girls) / 5000m (U16 boys and U18 women) / 6500m (U18 men)",
-      "ageGroups": "U12, U14, U16 and U18, with separate races for boys and girls",
-      "cost": "£25 for the whole league, paid once",
-      "link": "http://www.westyorkshireathletics.org.uk/wyxcl26index.htm",
-      "notes": "Meeting 2 of 5, and a Saturday rather than a Sunday. Races start no earlier than: 11:45 U12 girls, 11:55 U12 boys, 12:05 U14 girls, 12:20 U14 boys, 12:40 U16 girls, 12:55 U16 boys, 13:00 U18 women, 13:20 U18 men. You need to run at least four of the five meetings to qualify for a league award."
-    },
-    {
-      "name": "West Yorkshire XC League - Race 3",
-      "date": "2026-12-05",
-      "time": "11:45",
-      "venue": "Middleton Park, Leeds",
-      "distance": "2500m (U12) / 3500m (U14) / 4000m (U16 girls) / 5000m (U16 boys and U18 women) / 6500m (U18 men)",
-      "ageGroups": "U12, U14, U16 and U18, with separate races for boys and girls",
-      "cost": "£25 for the whole league, paid once",
-      "link": "http://www.westyorkshireathletics.org.uk/wyxcl26index.htm",
-      "notes": "Meeting 3 of 5, and a Saturday rather than a Sunday. Races start no earlier than: 11:45 U12 girls, 11:55 U12 boys, 12:05 U14 girls, 12:20 U14 boys, 12:40 U16 girls, 12:55 U16 boys, 13:00 U18 women, 13:20 U18 men. You need to run at least four of the five meetings to qualify for a league award."
-    },
-    {
       "name": "West Yorkshire XC League - Race 4",
       "date": "2027-01-17",
       "time": "11:45",
@@ -208,17 +101,6 @@
       "entryDeadline": "2027-01-02",
       "link": "https://www.race-results.co.uk/results/2027",
       "notes": "The county championships, used to pick the Yorkshire teams for the Inter-Counties Championships on 13 March 2027. Enter online in advance - entries close on Saturday 2 January, there are no late entries, and no refunds if you drop out. You must be born in North, South or West Yorkshire, or have lived in the county for the last nine months, be a first claim club member and be registered with England Athletics. Run in your club vest. Start times: U14 girls 10:50, U14 boys 11:10, U16 girls 11:30, U16 boys 11:55, U18 women and U20 women 12:20, U18 men 13:45, U20 men 14:15. Collect numbers from your club's team manager on the day, not at the desk. Expect much the same course as the West Yorkshire League race here on 5 December, maybe with an extra bit of lap - the course map is provisional and may change. Parking in the park is limited; free overflow parking near the John Charles Centre for Sport (South Leeds Stadium) is about a mile's walk from the start. Portaloos on site but no changing rooms or showers. Medals to the first three runners and first three teams in each race, with three to score in the junior age groups. Results go up online on the race-results site."
-    },
-    {
-      "name": "LSSA Schools Cross Country League - Race 2",
-      "date": "2026-11-28",
-      "time": "10:00",
-      "venue": "The Clearings, Middleton Park, Middleton Grove, Belle Isle, Leeds, LS11 5DJ",
-      "distance": "1 to 3.6 miles, depending on age",
-      "ageGroups": "School years 3 to 10",
-      "entryDeadline": "2026-11-25",
-      "link": "https://leedsschoolssports.co.uk",
-      "notes": "A schools league run by Leeds Schools Sports Association, not a club race. Your child can only run if their school enters them - the school's team manager (usually a teacher) does the entry, and parents cannot enter directly. The school must be affiliated to LSSA (primary schools can also take part through the Leeds Well Schools Partnership). Anyone entered for race 1 is already entered for this race and the rest of the series. Entries for this race close at 6pm on Wednesday 25 November, and there is no entry on the day. Primary school races start at 10:00 and high school races at 11:15. The high school races are also trials for the Leeds team for West Yorkshire Schools - over-age pupils must run in the race for their age, not their school year. Each runner has a race number with a timing chip to keep all season; teachers hand them out on the day and collect them afterwards. Race HQ is at The Clearings. There are toilets, but no water, changing rooms, showers or bag store. No dogs allowed."
     },
     {
       "name": "LSSA Schools Cross Country League - Race 3",
